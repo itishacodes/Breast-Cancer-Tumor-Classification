@@ -1,6 +1,6 @@
-**Name: Prakhar Bhardwaj**\
-**Reg No: 23MEI10051**\
-**Application no: IN26011412**\
+**Name: Itisha Maheshwari**\
+**Reg No: 23BCE10851**\
+**Application no: IN26011626**\
 **Batch Number: 1(A)**
 
 # AI-ML-Assignment-4
